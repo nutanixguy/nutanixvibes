@@ -3,8 +3,7 @@ title: "Citrix DaaS has an MCP server in preview, and the tools are read-only"
 description: "Citrix's DaaS MCP server is in preview, hosted in Citrix Cloud, and the tools only read. What the docs actually say, and how I'd start if I tried it."
 ogImage: ../../assets/images/post-citrix-daas-mcp-preview.webp
 ogImageAlt: "A cartoon bearded man in a baseball cap and headphones studies a monitoring dashboard with an AI assistant, a magnifying glass, an eye icon, a lock, and a sticky note that says LOOK, DON'T TOUCH, with a green soda bottle beside him."
-pubDatetime: 2026-12-01T14:00:00.000Z
-updated: 2026-11-29T14:00:00.000Z
+pubDatetime: 2026-12-01T02:15:00.000Z
 author: Jamie Terrell
 tags:
   - Citrix
@@ -15,7 +14,6 @@ tags:
 level: beginner
 topic: Citrix
 draft: false
-unlisted: true
 ---
 
 So I'm still early with AI in my day-to-day work, and I've got one rule I don't bend. Read-only first. Look around, ask questions, and don't change anything until I understand what the tool can actually do.
